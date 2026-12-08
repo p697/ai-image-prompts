@@ -6,8 +6,10 @@
 [CC0](LICENSE): copy them, change them, use them anywhere, no credit needed.
 
 Thousands more, from creators across the web and credited to each of them, are on **[prompix.ai](https://prompix.ai)**:
-[AI image prompts](https://prompix.ai/image-prompts) · [AI video prompts](https://prompix.ai/video-prompts) · [text prompts](https://prompix.ai/text-prompts) ·
-[game prompts](https://prompix.ai/game-prompts) · [trending](https://prompix.ai/trending) · [prompt of the day](https://prompix.ai/daily)
+[AI image prompts](https://prompix.ai/image-prompts) · [AI video prompts](https://prompix.ai/video-prompts) · [AI game prompts](https://prompix.ai/game-prompts) ·
+[Image to Prompt](https://prompix.ai/image-to-prompt) · [trending](https://prompix.ai/trending) · [prompt of the day](https://prompix.ai/daily) · [iOS App](https://apps.apple.com/app/id6822283489)
+
+Popular guides: [Christmas AI photo prompts](https://prompix.ai/trends/christmas-ai-photo-prompts) · [80s photo prompts](https://prompix.ai/trends/80s-photo-prompts) · [AI portrait prompts](https://prompix.ai/uses/portraits) · [Gemini AI photo prompts](https://prompix.ai/models/nano-banana/portraits)
 
 By model: [GPT Image prompts](https://prompix.ai/models/gpt-image) · [Nano Banana prompts](https://prompix.ai/models/nano-banana) · [Midjourney prompts](https://prompix.ai/models/midjourney) · [Seedream prompts](https://prompix.ai/models/seedream)
 

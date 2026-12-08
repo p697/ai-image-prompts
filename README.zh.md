@@ -6,8 +6,10 @@
 商用，不需要署名。
 
 更多来自各平台创作者的提示词（都标注了作者和原帖）在 **[prompix.ai](https://prompix.ai/zh)**：
-[AI 绘画提示词](https://prompix.ai/zh/image-prompts) · [AI 视频提示词](https://prompix.ai/zh/video-prompts) · [ChatGPT、Claude、Gemini 提示词](https://prompix.ai/zh/text-prompts) ·
-[AI 游戏提示词](https://prompix.ai/zh/game-prompts) · [本周热门](https://prompix.ai/zh/trending) · [每日一期](https://prompix.ai/zh/daily)
+[AI 绘画提示词](https://prompix.ai/zh/image-prompts) · [AI 视频提示词](https://prompix.ai/zh/video-prompts) · [AI 游戏提示词](https://prompix.ai/zh/game-prompts) ·
+[图片转提示词](https://prompix.ai/zh/image-to-prompt) · [本周热门](https://prompix.ai/zh/trending) · [每日一期](https://prompix.ai/zh/daily)
+
+热门专题：[圣诞 AI 照片提示词](https://prompix.ai/zh/trends/christmas-ai-photo-prompts) · [80 年代照片提示词](https://prompix.ai/zh/trends/80s-photo-prompts) · [人像照片提示词](https://prompix.ai/zh/uses/portraits) · [Gemini 人像提示词](https://prompix.ai/zh/models/nano-banana/portraits)
 
 按模型：[GPT Image 提示词](https://prompix.ai/zh/models/gpt-image) · [Nano Banana 提示词](https://prompix.ai/zh/models/nano-banana) · [Midjourney 提示词](https://prompix.ai/zh/models/midjourney) · [Seedream 提示词](https://prompix.ai/zh/models/seedream)
 
