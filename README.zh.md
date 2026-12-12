@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-93 条由 [Prompix](https://prompix.ai/zh) 编写并实测过的 AI 绘画提示词，每条都附上生成的图片。全部以 [CC0](LICENSE) 发布：可以随意复制、修改、
+94 条由 [Prompix](https://prompix.ai/zh) 编写并实测过的 AI 绘画提示词，每条都附上生成的图片。全部以 [CC0](LICENSE) 发布：可以随意复制、修改、
 商用，不需要署名。
 
 更多来自各平台创作者的提示词（都标注了作者和原帖）在 **[prompix.ai](https://prompix.ai/zh)**：
@@ -17,7 +17,7 @@
 
 - [插画](#插画)（22）
 - [人像](#人像)（21）
-- [海报](#海报)（12）
+- [海报](#海报)（13）
 - [修图](#修图)（10）
 - [美食](#美食)（8）
 - [产品](#产品)（4）
@@ -550,6 +550,18 @@ Group: a three-generation family of eleven in red sweaters, the grandparents sea
 ```
 
 ## 海报
+
+### [圣诞丑毛衣日的年鉴页](https://prompix.ai/zh/prompts/fp-ugly-christmas-sweater-yearbook-page)
+
+<a href="https://prompix.ai/zh/prompts/fp-ugly-christmas-sweater-yearbook-page"><img src="https://api.prompix.ai/media/w480/24dc25a2ffa3202d2d298dc207490fac405920556d3abb758b7de1ccb8ecbe95.jpg" alt="圣诞丑毛衣日的年鉴页" width="360"></a>
+
+改开头的团队、年份和九条说明就能用：一页员工年鉴，九个同事在同一块背景布前冷着脸，穿着九件真的很丑的手织圣诞毛衣，毛衣图案还会配合说明。财务部、夜班病房、后厨、物理系都验证过。
+
+**模型：** GPT Image 2.6
+
+```text
+团队："Accounts Payable"。年份：“2026”。说明文字："Most likely to reply all", "Best spreadsheet, worst sweater", "Brought the cookies", "Still on mute", "Out of office since June", "Knitted it on the train", "Thinks this is formal wear", "Lost the Secret Santa list", "Wore it to the board meeting"。一页员工年鉴，平铺拍摄，让页面填满整个画面：上面是该团队参加丑毛衣日的页面。顶部用粗体窄体无衬线字体排印标题"Accounts Payable"，下方用较小字号写着一行“Ugly Christmas Sweater Day 2026”。标题下方是严格的九人肖像网格，三行三列，每张尺寸相同，白色间距均匀。每张肖像采用相同布景：不同年龄和族裔的成年同事，以头肩像呈现，背景为相同的蓝灰色斑驳摄影棚背景，前方采用相同的柔和灯光；每人穿着一件不同的、真正丑陋的手工针织圣诞毛衣，上面缀有不规则绒球、金属箔条或缝上的毛毡驯鹿；每个人都带着不同的面无表情或自豪神情。每张肖像下方用小号斜体衬线字体配一条简短说明，按上述说明的顺序排列，每张肖像一条，拼写必须与原文完全一致，且不加引号。页面印在略带光泽的涂布纸上，有细腻的半色调纹理、一侧边缘淡淡的折痕阴影，以及角落处的页码。避免：任何其他文字、品牌标志、毛衣上的字母或数字、真实人物、儿童。
+```
 
 ### [你的城市圣诞木刻贺卡](https://prompix.ai/zh/prompts/fp-christmas-linocut-town-card)
 

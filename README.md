@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh.md)
 
-93 AI image prompts written and tested by [Prompix](https://prompix.ai), each shown with its result. They are released under
+94 AI image prompts written and tested by [Prompix](https://prompix.ai), each shown with its result. They are released under
 [CC0](LICENSE): copy them, change them, use them anywhere, no credit needed.
 
 Thousands more, from creators across the web and credited to each of them, are on **[prompix.ai](https://prompix.ai)**:
@@ -17,7 +17,7 @@ By model: [GPT Image prompts](https://prompix.ai/models/gpt-image) · [Nano Bana
 
 - [Illustration](#illustration) (22)
 - [Portraits](#portraits) (21)
-- [Posters](#posters) (12)
+- [Posters](#posters) (13)
 - [Photo editing](#photo-editing) (10)
 - [Food](#food) (8)
 - [Product](#product) (4)
@@ -606,6 +606,18 @@ A lighting study that shows Rembrandt lighting in one picture: a portrait of an 
 ```
 
 ## Posters
+
+### [Ugly Christmas Sweater Day Yearbook Page](https://prompix.ai/prompts/fp-ugly-christmas-sweater-yearbook-page)
+
+<a href="https://prompix.ai/prompts/fp-ugly-christmas-sweater-yearbook-page"><img src="https://api.prompix.ai/media/w480/24dc25a2ffa3202d2d298dc207490fac405920556d3abb758b7de1ccb8ecbe95.jpg" alt="Ugly Christmas Sweater Day Yearbook Page" width="360"></a>
+
+Just change the opening team's name, year, and nine descriptions to use this: one employee yearbook page, with nine coworkers in front of the same backdrop, all deadpan and wearing nine genuinely ugly hand-knit Christmas sweaters whose patterns match the descriptions. Finance, the night-shift ward, the back kitchen, and the physics department have all tested it.
+
+**Model:** GPT Image 2.6
+
+```text
+Team: "Accounts Payable". Year: "2026". Captions: "Most likely to reply all", "Best spreadsheet, worst sweater", "Brought the cookies", "Still on mute", "Out of office since June", "Knitted it on the train", "Thinks this is formal wear", "Lost the Secret Santa list", "Wore it to the board meeting". A page from a staff yearbook, photographed flat so the page fills the whole frame: the page of the team above for its Ugly Christmas Sweater Day. At the top, in a bold condensed sans serif, the headline "Accounts Payable" and below it a smaller line "Ugly Christmas Sweater Day 2026". Under the headline, a strict grid of nine portraits in three rows of three, all the same size with equal white gutters. Every portrait is the same set-up: an adult coworker of a different age and ethnicity in head-and-shoulders view, shot against the same mottled blue-grey studio backdrop with the same soft front light, each wearing a different truly ugly hand-knitted Christmas sweater with lumpy pom-poms, tinsel or felt reindeer sewn on, each with a different deadpan or proud expression. Under each portrait is one short caption in small italic serif type, taken in order from the captions above, one per portrait, spelled exactly as written and without quotation marks. The page is printed on slightly glossy coated paper with fine halftone texture, a faint fold shadow at one edge and a page number in the bottom corner. Avoid: any other text, brand logos, letters or numbers on the sweaters, real people, children.
+```
 
 ### [Your city's Christmas woodcut card](https://prompix.ai/prompts/fp-christmas-linocut-town-card)
 
