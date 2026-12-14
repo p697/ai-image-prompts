@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh.md)
 
-94 AI image prompts written and tested by [Prompix](https://prompix.ai), each shown with its result. They are released under
+88 AI image prompts written and tested by [Prompix](https://prompix.ai), each shown with its result. They are released under
 [CC0](LICENSE): copy them, change them, use them anywhere, no credit needed.
 
 Thousands more, from creators across the web and credited to each of them, are on **[prompix.ai](https://prompix.ai)**:
@@ -15,9 +15,9 @@ By model: [GPT Image prompts](https://prompix.ai/models/gpt-image) · [Nano Bana
 
 ## Contents
 
-- [Illustration](#illustration) (22)
-- [Portraits](#portraits) (21)
-- [Posters](#posters) (13)
+- [Illustration](#illustration) (20)
+- [Portraits](#portraits) (18)
+- [Posters](#posters) (12)
 - [Photo editing](#photo-editing) (10)
 - [Food](#food) (8)
 - [Product](#product) (4)
@@ -111,26 +111,6 @@ Change the person and location at the start to use: an easel set up at a night-s
 Subject: a baker in his forties shaping loaves of dough on a floured table. Setting: a small bakery kitchen at 4 a.m., warm oven glow and a window still dark outside. A photo taken inside this place at night: in the foreground, on a wooden easel set up right there, stands a still-wet oil painting of this very scene in the manner of Vincent van Gogh's late period; behind the easel, slightly out of focus, the real person goes on working in the real place, in the same pose as in the painting. The painting fills about two-thirds of the frame and is the sharp subject. Paint handling: thick impasto from a loaded one-inch flat bristle brush and a palette knife; short directional strokes that follow the forms, radiate around the lights and run in parallel ribbons across the floor; raised ridges of paint catching the light; bare canvas showing near the edges; dark blue-violet outlines; complementary colors side by side, cobalt against orange, viridian against vermilion, lemon yellow against violet. A palette smeared with the same colors and two brushes rest on the easel ledge. The real scene behind is an ordinary photo with natural colors, so the contrast between paint and reality is obvious. Not a copy of any existing painting. Avoid: readable text, brand logos, a starry night sky, sunflowers, the painter's face.
 ```
 
-### [Female drummer between sets](https://prompix.ai/prompts/fp-drummer-between-sets)
-
-<a href="https://prompix.ai/prompts/fp-drummer-between-sets"><img src="https://api.prompix.ai/media/w480/f5cdea34fca0eef8c5977f8f34f8ea4e2d07ddca0bc8197b75616509c6644ffe.jpg" alt="Female drummer between sets" width="360"></a>
-
-Japanese-style illustration: on a small bar stage, a female drummer looks down to adjust her drums between sets, one drumstick clenched in her teeth and another tucked behind her ear, tape wrapped around her wrist. A bassist or bartender would have the same quiet cool.
-
-**Model:** Seedream 5.0 Pro
-
-```text
-A vertical Japanese-style illustrated portrait, with clean lines, flat colour, and a touch of halftone texture. An East Asian woman drummer in her twenties sits behind a drum kit on a small bar stage, looking down to loosen a screw on one drum between sets. She has one drumstick clenched in her teeth and another tucked behind her ear. Her shoulder-length black hair is tied in a low ponytail, with a few loose strands over her forehead. She wears a loose black tank top under a faded denim jacket with the sleeves rolled up, and white tape wrapped around her wrist. Correct number of fingers. In the background, warm orange stage lights and blurred audience silhouettes; light reflects off the drumheads. Use only warm orange, deep blue, denim blue, and ivory. Quiet, focused, a little cool. No text in the image.
-```
-
-<details><summary>Original prompt (中文)</summary>
-
-```text
-一张竖版的日系插画人像，干净的线条加平涂上色，带一点网点质感。一位二十多岁的东亚女鼓手坐在小酒吧舞台的鼓组后面，演出间隙低头拧松一只鼓的螺丝，嘴里咬着一根鼓棒，另一根夹在耳后。齐肩的黑发扎成低马尾，额前几缕碎发，宽松的黑色背心外面套一件褪色的牛仔外套，袖子卷起，手腕上缠着白色胶布，手指数量正确。背景是暖橙色的舞台灯和模糊的观众剪影，鼓面反着光。配色只有暖橙、深蓝、牛仔蓝和米白。安静、专注、有点酷。画面里不要任何文字。
-```
-
-</details>
-
 ### [Watercolour sketch of a librarian](https://prompix.ai/prompts/fp-librarian-watercolour-sketch)
 
 <a href="https://prompix.ai/prompts/fp-librarian-watercolour-sketch"><img src="https://api.prompix.ai/media/w480/97e1deee984f566791003b3ece5ccb53b9441a850d39f3902a99e70c34291712.jpg" alt="Watercolour sketch of a librarian" width="360"></a>
@@ -214,26 +194,6 @@ An open handmade pop-up card, with a paper train station rising from the fold: a
 ```text
 A handmade pop-up Christmas card standing open on a wooden table in warm evening lamplight, portrait format. As the card opens, a paper railway station rises out of the fold: a small platform with a station clock, a lamp post and a bench, a little steam train pulling in, and three paper figures with suitcases waiting, all cut from white and cream card with the tabs and folds visible. Paper snowflakes on fine threads hang above the platform. On the left inside page, hand-lettered in green ink: "home for christmas". Palette of cream, forest green, warm red and lamplight gold. Shallow depth of field, visible paper texture and crisp cut edges.
 ```
-
-### [The Nine-Nine Cold-Dispelling Chart](https://prompix.ai/prompts/fp-jiujiu-xiaohan)
-
-<a href="https://prompix.ai/prompts/fp-jiujiu-xiaohan"><img src="https://api.prompix.ai/media/w480/375a0c08cb899142d8761597ac922678a98c2fb0b2513a4549618bd23ee1ad69.jpg" alt="The Nine-Nine Cold-Dispelling Chart" width="360"></a>
-
-A Nine-Nine Cold-Dispelling Chart, with one petal colored red each day starting from the winter solstice. Only one blossom is red on the lightly inked plum branch printed in woodblock style. You can print it out and really color one petal each day.
-
-**Model:** Qwen Image 3.0 Pro
-
-```text
-A vertical “Nine-Nine Cold-Dispelling Chart,” in a woodblock watermark style, printed on slightly fibrous ivory rice paper. In the center is a plum branch slanting across the page, its trunk outlined in pale ink, bearing nine plum blossoms with petals shown only as hollow outlines. A few petals on the lowest blossom have already been filled in vermilion, while the others remain blank, indicating that one petal is colored red each day starting from the winter solstice. On the right, write the title vertically: 「九九消寒」, with a small line below: 「冬至起 日染一瓣」. Stamp a small square vermilion seal in the lower left, with 「冬至」 carved in it. Use only pale ink, vermilion and ivory. The soft bleeding of the woodblock print and the paper fibers are clearly visible, with generous blank space. All text must use Simplified Chinese characters, reproduced exactly, with no other text.
-```
-
-<details><summary>Original prompt (中文)</summary>
-
-```text
-一幅竖版的「九九消寒图」，木版水印风格，印在略带纤维的米白宣纸上。画面中央是一枝横斜的梅花，枝干用淡墨勾勒，枝上开着九朵梅花，花瓣只画空心轮廓；最下面一朵的几片花瓣已经用朱红填满，其余花瓣还是空白，意思是从冬至开始每天染红一瓣。画面右侧竖排题字「九九消寒」，下面一行小字「冬至起 日染一瓣」。左下角钤一方朱红小印，印文为「冬至」。只有淡墨、朱红和米白三种颜色，木版水印的晕染和纸张纤维清晰可见，留白宽松。全部文字用简体字，逐字照写，不要其他文字。
-```
-
-</details>
 
 ### [An antique map of an apartment](https://prompix.ai/prompts/fp-map-of-the-known-flat)
 
@@ -413,18 +373,6 @@ Change the opening name and stocking style, then upload a pet photo to use: the 
 Name on the stocking: "MOCHI". Stocking: a red stocking with a white snowflake band. Turn the pet in the photo I upload into a Christmas portrait: the same animal, with the same breed, markings, colours and eyes, peeking out of the top of a huge hand-knitted Christmas stocking that hangs from a mantelpiece. Only its head and front paws show above the stocking's thick white cuff, with the paws resting on the cuff. The stocking is the one above, in chunky wool with visible stitches and a few loose fibres, and the cuff has the name above stitched across it in red cross-stitch capital letters, spelled exactly as written. Close framing: the stocking and the pet fill most of the frame, with the mantel edge at the top carrying a garland of real pine branches and three small brass bells. Warm firelight comes from below left and soft window light from the right, putting a glow along the edges of the fur. Behind, a dim warm room with tiny out-of-focus tree lights. Shot on a full-frame camera with an 85 mm lens, shallow depth of field, the eyes sharp, natural fur texture, light film grain. Avoid: any other text, people, cartoon eyes, a Santa hat on the pet, logos.
 ```
 
-### [A Florist’s Year in Polaroids](https://prompix.ai/prompts/fp-florist-polaroid-wall)
-
-<a href="https://prompix.ai/prompts/fp-florist-polaroid-wall"><img src="https://api.prompix.ai/media/w480/7f9fd713de19eadc4ba34d914cd7abcf6f05618feaa16f02e3057dd6386ccd1b.jpg" alt="A Florist’s Year in Polaroids" width="360"></a>
-
-A corkboard on a bedroom wall, pinned with thirty Polaroids documenting a year in the life of a woman who runs a flower shop: holding a bundle of eucalyptus, so tired she falls asleep between buckets, laughing with a sunflower tucked behind her ear, wrapping flowers, standing in the rain, sitting on a box eating noodles… A few dried flowers are pinned beside them. Adapt it to anyone’s year.
-
-**Model:** Nano Banana 2.1
-
-```text
-A cork board on a bedroom wall covered edge to edge with about thirty instant photos pinned in a loose grid, photographed straight on in warm lamp light. Every photo shows the same East Asian woman in her late twenties with a short black bob and a small silver nose stud, a florist, across one year: holding an armful of eucalyptus, asleep on the shop floor among buckets, laughing with a sunflower behind her ear, wrapping a bouquet, wet hair in the rain outside the shop, eating noodles on a crate, and many more small moments. The same face, haircut and nose stud in every photo, real skin texture. Each photo has a blank white border with no writing. A few dried flowers tucked into the edges of the board. No text anywhere.
-```
-
 ### [Four Selfies by a Seventy-Year-Old](https://prompix.ai/prompts/fp-grandma-learns-selfies)
 
 <a href="https://prompix.ai/prompts/fp-grandma-learns-selfies"><img src="https://api.prompix.ai/media/w480/6a9461bc56ecd8e01f40385fe5b6fb82896ca4328700408fd1039e9e2da5d4b1.jpg" alt="Four Selfies by a Seventy-Year-Old" width="360"></a>
@@ -503,38 +451,6 @@ Change the group and location at the start to use: a timed selfie taken after th
 
 ```text
 Group: a three-generation family of eleven in red sweaters, the grandparents seated in the middle. Place: the courtyard of an old Beijing hutong house during Spring Festival. A group photo taken on a self-timer by a camera on a small tripod. Everyone in the group is already in place, smiling and posing, still and sharp, except the one person who set the timer: they are caught mid-sprint back toward the group, motion-blurred, one foot in the air, arms flailing, half laughing, about to squeeze into a gap at the end of the row. A few people in the group are turning to look at them and starting to laugh. Natural light, honest colors, a slightly wide lens, the group fills most of the frame. Avoid: readable text, brand logos, extra limbs, distorted faces, a stiff studio look.
-```
-
-### [Flash-drag portrait at night](https://prompix.ai/prompts/fp-rear-curtain-flash-portrait)
-
-<a href="https://prompix.ai/prompts/fp-rear-curtain-flash-portrait"><img src="https://api.prompix.ai/media/w480/c8674e88a7c79db4b630c789e65d4e4cfd09933d1b1428cbb2d1e8ed25628fde.jpg" alt="Flash-drag portrait at night" width="360"></a>
-
-Just change the person and place at the beginning and it’s ready to use: slow shutter and flash at night, with the camera swung while shooting. The flash freezes the face, while the background lights stretch into horizontal streaks across the frame. It worked for all four people we tried in GPT Image 2.6.
-
-**Model:** GPT Image 2.6
-
-```text
-Person: 二十岁出头的黑人女生，很短的寸头，戴一对小银耳环，穿米白色风衣. Location: 冬夜里游乐园的旋转木马前. A single handheld nighttime portrait photo, filling the frame edge to edge. Shoot with a slow shutter and on-camera flash, panning the camera horizontally during the exposure. Make the technique immediately recognizable: not a single part of the background is in focus; the overall scene is two to three stops darker than the person, and the ground is nearly black. Every light—streetlights, car lights, and lights in stalls and shops—is stretched into long horizontal streaks; at least several run across the full width of the frame. The streaks vary in thickness and curve, with warm orange, magenta, and blue-green colors. The road surface, crowd, and buildings in the background are reduced to blurry blocks of color and trails; pedestrians are stretched into colored bars with no discernible facial features. Signs and lightboxes are unrecognizable, and no text is visible. The person is the only sharp subject in the frame: direct on-camera flash brightly illuminates the face and upper body, far brighter than the background, with crisp skin, hair strands, and clothing texture. Hard-edged patches of direct-flash shadow appear below the nose and chin. On the side of the body facing away, show a translucent motion trail made only of a horizontal stretch of clothing color, no wider than half the body, with no head outline or facial features. The person is turning back to look at the camera while walking, with a natural expression, as if someone just called out—not a posed smile. Three-quarter-length view, placed slightly off-center, with a little space above the head. Film: color negative, prominent grain, green-tinged shadows, and a slight glow around the highlights in the light trails. Avoid: sharp backgrounds; legible signs or text; brand logos; a blurred face; a second face or head in the motion trail; two bodies of the same person; split top/bottom or left/right panels; extra fingers; skin smoothing; HDR; illustration style.
-```
-
-<details><summary>Original prompt (中文)</summary>
-
-```text
-人物：二十岁出头的黑人女生，很短的寸头，戴一对小银耳环，穿米白色风衣。地点：冬夜里游乐园的旋转木马前。一张单独的夜间手持人像照片（画面铺满到四边），拍法是慢门加机顶闪光、拍摄时相机横向甩动，画面要一眼看出这种拍法：背景没有一处是清晰的，整体比人物暗两到三档，地面几乎是黑的；所有的灯（路灯、车灯、摊位和店铺的灯泡）都被拉成横向的长光带，至少有几条横穿整个画面宽度，光带有粗有细、有弯曲，颜色是暖橙、品红和青绿；背景里的路面、人群和建筑只剩下模糊的色块和拖痕，行人被拉成看不出五官的色条，看不出招牌和灯箱的形状，也没有任何文字。人物是画面里唯一清晰的东西：脸和上半身被机顶闪光正面打亮，比背景亮得多，皮肤、发丝、衣服纹理锐利，鼻子下方和下巴下有闪光直打的小块硬阴影；身体朝后的那一侧有一道半透明的拖痕，只是衣服颜色被横向拉出来的一截，宽度不超过身体的一半，没有头部轮廓，也没有五官。人物：在走动中回头看镜头，表情自然，像刚被人叫住，不是摆好的笑；七分身，放在画面中间偏一侧，头顶上方留一点空。胶片：彩色负片，颗粒明显，暗部偏绿，光带高光处有一点光晕。避免：背景清晰、看得清的招牌和文字、品牌标志、脸部模糊、残影里出现第二张脸或第二个头、同一个人出现两个身体、上下或左右分格、多余的手指、磨皮、HDR、插画感。
-```
-
-</details>
-
-### [The Seventh Passport Photo](https://prompix.ai/prompts/fp-seventh-id-photo)
-
-<a href="https://prompix.ai/prompts/fp-seventh-id-photo"><img src="https://api.prompix.ai/media/w480/a7e9e7c84604aeeae617f9787b8d96d79e1a725b78a92e0da62bdada6e93156c.jpg" alt="The Seventh Passport Photo" width="360"></a>
-
-Change the person and background color at the beginning to use this: a sheet of eight identical passport photos, except the person cannot hold back a laugh in the seventh. Four people and four background colors have been verified. Seven are the same and one breaks into laughter, clear at a glance.
-
-**Model:** GPT Image 2.6
-
-```text
-Person: a Black woman in her early twenties with box braids pulled up into a bun and small gold stud earrings, in a white blouse. Background color: red. A real uncut sheet of passport photos straight from a photo studio printer, photographed flat from directly above. Eight small identical-size portrait photos in two rows of four on glossy photo paper, separated by thin white cutting lines with tiny crop marks at the corners. Seven of the eight are the same strict ID photo: facing the camera, shoulders square, neutral closed-mouth expression, hair neatly tucked, even flat studio light, plain red background. The seventh photo (second row, third from the left) is the take where the person could not hold it any longer: eyes squeezed shut, laughing with teeth showing, head tilted, a strand of hair falling loose, with exactly the same light, framing and background. The paper has soft glossy reflections and one corner curls up slightly. Avoid: any text, logos or watermarks, faces that differ between photos, more or fewer than eight photos, a collage look, digital drop shadows.
 ```
 
 ### [Passengers in the Rearview Mirror](https://prompix.ai/prompts/fp-taxi-rear-view-passenger)
@@ -671,26 +587,6 @@ City: 哈尔滨. Year: 2026. Inks: 冰蓝、砖红. View: 松花江边冻住的�
 
 ```text
 城市：哈尔滨。年份：2026。油墨：冰蓝、砖红。取景：松花江边冻住的江面和长长的防洪堤，冰面上凿开一个方形冰窟窿。一张竖版两色孔版印刷（Risograph）城市海报，印在米白色粗面纸上。画面就是参数区写的取景：这是这座城本地人每天看到的一种日常结构，不是这座城最出名的地标，画面里不出现任何著名地标。构图由取景本身的形状决定，配两到三个只属于这里的细节，再加两三个很小的人，在做这里每天都在做的事。画法：整张图由大块平涂色块构成，最多分四层（前景、中景、视觉中心、远景）；细节只画在视觉中心，远景只用一层剪影；不用细密的排线。油墨：只用参数区写的这两种油墨，不用任何别的颜色；两种油墨叠印的地方自然生成第三种颜色；纸的米白就是画面里的高光和天空；不用渐变。印刷质感：两版之间有约 1 毫米的套色错位，平涂色块里有孔版特有的颗粒和轻微不均，暗部用粗网点，边缘略有毛刺。版式：图像是一个直线裁切的长方形，左、右两边留出等宽的纸白边，约为海报宽度的 6%；图像占海报上部约三分之二，下部三分之一是大片留白和文字。文字只有这四项，全部用两种油墨里较深的那一种：城市中文名，大号宋体，横排；城市英文名，小号全大写，字距拉开；一行不超过十个字的中文短句，小号，写一种只有这里才有的声音、气味或时刻，不用"生活""从容""城市"这类泛词，短句末尾不加任何标点；中文名、英文名、短句在图像下方左对齐成一列；年份 2026 单独放在右下角，和短句底边对齐。所有文字逐字准确，全部用简体字。避免：著名地标、明信片机位、细线铜版画、水彩、渐变天空、3D 渲染、贴纸感、卡通人物、招牌和品牌文字、上面四项以外的任何文字、参数区以外的油墨颜色、外框和装饰花边、塞得太满的画面。
-```
-
-</details>
-
-### [Woodblock family portrait for 2027](https://prompix.ai/prompts/fp-new-year-family-woodcut)
-
-<a href="https://prompix.ai/prompts/fp-new-year-family-woodcut"><img src="https://api.prompix.ai/media/w480/a0b8a7010b64949862abfa28026294cffb08745390b006b23365231f2e2f7d5a.jpg" alt="Woodblock family portrait for 2027" width="360"></a>
-
-A New Year family portrait in multicolour woodblock-print style: three generations, six adults squeezed together in front of a wooden door decorated with Spring Festival couplets; Grandma holds a lamb plush, while some people stifle a laugh and others look serious. Swap in your family’s headcount and year to make it a New Year print.
-
-**Model:** GPT Image 2.6
-
-```text
-A vertical multicolour woodblock family portrait, printed on slightly fibrous beige rice paper, as if carved into a woodblock with a knife and then printed, with bold lines and distinct black-and-white shapes. A family of six adults posing together for the New Year, with no children in the image: in the back row stands a couple in their fifties, alongside their daughter, who is twenty-eight or twenty-nine, and her fiancé; all four look like adults. In the front row sits an elderly couple in their seventies, with full heads of white hair; Grandma holds a little white lamb plush in her arms. Everyone wears thick winter clothes, and someone has a red scarf. Faces are simple, but everyone has a different expression: some stifle a laugh, others look serious. The background is a wooden door with red-paper Spring Festival couplets on either side; the red paper has no writing. Use only three colours: vermilion, ink black, and beige, with wood grain texture and slight misregistration between colours. Across the top, carve 「全家福 二〇二七」 horizontally. Use Simplified Chinese for all text and copy it exactly character by character; no other text in the image.
-```
-
-<details><summary>Original prompt (中文)</summary>
-
-```text
-一幅竖版的套色木刻版画全家福，印在略带纤维的米色宣纸上，像用刻刀在木板上刻出来再拓印的，线条粗、黑白块面分明。一家六口成年人在新年里拍合影，画面里没有儿童：后排站着一对五十岁左右的夫妻，和他们二十八九岁的女儿、女儿的未婚夫，四个人都是成年人的样貌；前排坐着一对七十多岁的老夫妻，满头白发，老奶奶怀里抱着一只白色的小羊玩偶。大家都穿着厚实的冬衣，有人围红围巾。脸部简洁但每个人神态不同，有人憋笑，有人正经。背景是一扇木门，两边贴着红纸春联，红纸上不写字。只用三种颜色：朱红、墨黑和米色，有木纹肌理和轻微套印错位。画面顶部横刻「全家福 二〇二七」。全部文字用简体字，逐字照写，画面上不要其他文字。
 ```
 
 </details>

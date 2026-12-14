@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-94 条由 [Prompix](https://prompix.ai/zh) 编写并实测过的 AI 绘画提示词，每条都附上生成的图片。全部以 [CC0](LICENSE) 发布：可以随意复制、修改、
+88 条由 [Prompix](https://prompix.ai/zh) 编写并实测过的 AI 绘画提示词，每条都附上生成的图片。全部以 [CC0](LICENSE) 发布：可以随意复制、修改、
 商用，不需要署名。
 
 更多来自各平台创作者的提示词（都标注了作者和原帖）在 **[prompix.ai](https://prompix.ai/zh)**：
@@ -15,9 +15,9 @@
 
 ## 目录
 
-- [插画](#插画)（22）
-- [人像](#人像)（21）
-- [海报](#海报)（13）
+- [插画](#插画)（20）
+- [人像](#人像)（18）
+- [海报](#海报)（12）
 - [修图](#修图)（10）
 - [美食](#美食)（8）
 - [产品](#产品)（4）
@@ -103,18 +103,6 @@ Character: an original lanky alien with three eyes, a bowl haircut and a striped
 Subject: a baker in his forties shaping loaves of dough on a floured table. Setting: a small bakery kitchen at 4 a.m., warm oven glow and a window still dark outside. 一张夜间在这个地点拍摄的照片：前景中，一幅仍未干透的油画立在就地架起的木画架上，以文森特·梵高晚期的风格描绘眼前这一幕；画架后方稍微失焦处，真实人物仍在真实地点继续工作，姿势与画中相同。画作占画面约三分之二，是清晰的主体。绘画技法：用蘸满颜料的一英寸扁平刷和调色刀厚涂；短促、有方向的笔触顺着形体，在灯光周围放射，并在地面上平行铺开；凸起的颜料脊线映着光；画布边缘附近露出底布；深蓝紫色的轮廓线；互补色并置，钴蓝配橙色，翠绿配朱红，柠檬黄配紫色。画架托板上放着一块抹有相同颜色的调色板和两支画笔。后方的真实场景是一张色彩自然的普通照片，因此颜料与现实的反差十分明显。不是对任何现有画作的复制。避免：可读文字、品牌标志、星空、向日葵、画家的脸。
 ```
 
-### [演出间隙的女鼓手](https://prompix.ai/zh/prompts/fp-drummer-between-sets)
-
-<a href="https://prompix.ai/zh/prompts/fp-drummer-between-sets"><img src="https://api.prompix.ai/media/w480/f5cdea34fca0eef8c5977f8f34f8ea4e2d07ddca0bc8197b75616509c6644ffe.jpg" alt="演出间隙的女鼓手" width="360"></a>
-
-日系插画：小酒吧舞台上，女鼓手趁演出间隙低头调鼓，嘴里咬着一根鼓棒，耳后夹着另一根，手腕缠着胶布。换成贝斯手或调酒师，也能呈现同样安静的酷劲。
-
-**模型：** Seedream 5.0 Pro
-
-```text
-一张竖版的日系插画人像，干净的线条加平涂上色，带一点网点质感。一位二十多岁的东亚女鼓手坐在小酒吧舞台的鼓组后面，演出间隙低头拧松一只鼓的螺丝，嘴里咬着一根鼓棒，另一根夹在耳后。齐肩的黑发扎成低马尾，额前几缕碎发，宽松的黑色背心外面套一件褪色的牛仔外套，袖子卷起，手腕上缠着白色胶布，手指数量正确。背景是暖橙色的舞台灯和模糊的观众剪影，鼓面反着光。配色只有暖橙、深蓝、牛仔蓝和米白。安静、专注、有点酷。画面里不要任何文字。
-```
-
 ### [图书管理员水彩速写](https://prompix.ai/zh/prompts/fp-librarian-watercolour-sketch)
 
 <a href="https://prompix.ai/zh/prompts/fp-librarian-watercolour-sketch"><img src="https://api.prompix.ai/media/w480/97e1deee984f566791003b3ece5ccb53b9441a850d39f3902a99e70c34291712.jpg" alt="图书管理员水彩速写" width="360"></a>
@@ -197,18 +185,6 @@ Subject: a baker in his forties shaping loaves of dough on a floured table. Sett
 
 ```text
 一张手工圣诞立体贺卡打开立在木桌上，沐浴在温暖的夜间灯光中，竖幅。贺卡展开时，一座纸制火车站从折缝中立起：小站台上有站钟、路灯和长椅，一列小蒸汽火车驶入，三个人形纸偶带着行李箱等候，所有物件都由白色和奶油色卡纸剪成，可见插舌和折痕。站台上方用细线悬挂着纸雪花。贺卡内页左侧用绿色墨水手写着："home for christmas"。色调为奶油色、森林绿、暖红色和灯光金色。浅景深，可见纸张纹理和利落的剪切边缘。
-```
-
-### [九九消寒图](https://prompix.ai/zh/prompts/fp-jiujiu-xiaohan)
-
-<a href="https://prompix.ai/zh/prompts/fp-jiujiu-xiaohan"><img src="https://api.prompix.ai/media/w480/375a0c08cb899142d8761597ac922678a98c2fb0b2513a4549618bd23ee1ad69.jpg" alt="九九消寒图" width="360"></a>
-
-冬至起每天染红一瓣的九九消寒图，木版水印的淡墨梅枝上只红了一朵。可以打印出来真的一天染一瓣。
-
-**模型：** Qwen Image 3.0 Pro
-
-```text
-一幅竖版的「九九消寒图」，木版水印风格，印在略带纤维的米白宣纸上。画面中央是一枝横斜的梅花，枝干用淡墨勾勒，枝上开着九朵梅花，花瓣只画空心轮廓；最下面一朵的几片花瓣已经用朱红填满，其余花瓣还是空白，意思是从冬至开始每天染红一瓣。画面右侧竖排题字「九九消寒」，下面一行小字「冬至起 日染一瓣」。左下角钤一方朱红小印，印文为「冬至」。只有淡墨、朱红和米白三种颜色，木版水印的晕染和纸张纤维清晰可见，留白宽松。全部文字用简体字，逐字照写，不要其他文字。
 ```
 
 ### [一间公寓的古地图](https://prompix.ai/zh/prompts/fp-map-of-the-known-flat)
@@ -381,18 +357,6 @@ Subject: a baker in his forties shaping loaves of dough on a floured table. Sett
 袜筒上的名字："MOCHI"。圣诞袜：a red stocking with a white snowflake band。把我上传照片中的宠物变成一张圣诞肖像：保持动物本身不变，品种、斑纹、颜色和眼睛都与原照相同；它从一只挂在壁炉架上的巨大手工编织圣诞袜顶部探出头来。只有头部和前爪露在圣诞袜厚厚的白色袜口上方，爪子搭在袜口上。圣诞袜采用上方的款式，以粗针羊毛编织，针脚清晰可见，还带几缕松散纤维；袜口上用红色十字绣大写字母绣着上方的名字，拼写必须完全一致。近距离构图：圣诞袜和宠物占据画面大部分，顶部的壁炉架边缘挂着一串真实的松枝花环和三只小铜铃。暖和的炉火从左下方照来，右侧透进柔和的窗光，在毛发边缘勾出光泽。身后是昏暗温暖的房间，树灯化为细小的虚化光点。使用全画幅相机和85 mm镜头拍摄，景深较浅，眼睛清晰对焦，保留自然毛发质感和轻微胶片颗粒。避免：任何其他文字、人物、卡通眼睛、给宠物戴圣诞帽、标志。
 ```
 
-### [花店女孩的一年拍立得墙](https://prompix.ai/zh/prompts/fp-florist-polaroid-wall)
-
-<a href="https://prompix.ai/zh/prompts/fp-florist-polaroid-wall"><img src="https://api.prompix.ai/media/w480/7f9fd713de19eadc4ba34d914cd7abcf6f05618feaa16f02e3057dd6386ccd1b.jpg" alt="花店女孩的一年拍立得墙" width="360"></a>
-
-卧室墙上一块软木板，钉满三十张拍立得，全是同一个开花店的女生的一年：抱一捆尤加利、累到睡在水桶中间、耳朵上别一朵向日葵大笑、包花、站在雨里、坐在箱子上吃面……边上插着几枝干花。换成任何一个人的一年。
-
-**模型：** Nano Banana 2.1
-
-```text
-一块挂在卧室墙上的软木板，从边到边贴满约三十张即时成像照片，照片以松散的网格排列；在温暖的灯光下正面拍摄。每张照片都记录了the same East Asian woman in her late twenties with a short black bob and a small silver nose stud, a florist这一年里的生活：holding an armful of eucalyptus, asleep on the shop floor among buckets, laughing with a sunflower behind her ear, wrapping a bouquet, wet hair in the rain outside the shop, eating noodles on a crate，还有许多其他小片段。每张照片里都是同一张脸、同一种发型和鼻钉，皮肤纹理真实。每张照片都带有空白的白色边框，没有文字。几朵干花夹在软木板边缘。任何地方都不要出现文字。
-```
-
 ### [七十岁学自拍的四连拍](https://prompix.ai/zh/prompts/fp-grandma-learns-selfies)
 
 <a href="https://prompix.ai/zh/prompts/fp-grandma-learns-selfies"><img src="https://api.prompix.ai/media/w480/6a9461bc56ecd8e01f40385fe5b6fb82896ca4328700408fd1039e9e2da5d4b1.jpg" alt="七十岁学自拍的四连拍" width="360"></a>
@@ -463,30 +427,6 @@ the same East Asian woman in her seventies who is learning to use the front came
 
 ```text
 Group: a three-generation family of eleven in red sweaters, the grandparents seated in the middle. Place: the courtyard of an old Beijing hutong house during Spring Festival. 一张由小三脚架上的相机定时拍摄的合照。合照中的每个人都已就位，微笑摆姿势，静止而清晰，只有设置定时器的那个人例外：他被拍到正冲回人群，处于奔跑中，画面模糊，一只脚腾空，双臂乱挥，半笑着，正要挤进队伍末端的空位。人群中有几个人转头看向他，开始发笑。自然光，真实色彩，稍广的镜头视角，人群占据画面大部分。避免：可读文字、品牌标志、多余肢体、扭曲的脸、生硬的影棚感。
-```
-
-### [夜间摇镜闪光人像](https://prompix.ai/zh/prompts/fp-rear-curtain-flash-portrait)
-
-<a href="https://prompix.ai/zh/prompts/fp-rear-curtain-flash-portrait"><img src="https://api.prompix.ai/media/w480/c8674e88a7c79db4b630c789e65d4e4cfd09933d1b1428cbb2d1e8ed25628fde.jpg" alt="夜间摇镜闪光人像" width="360"></a>
-
-只要替换开头的人物和地点就能使用：夜间慢门加闪光灯，拍摄时摇晃相机，闪光灯定格面部，背景灯光拉成横贯画面的光带。在 GPT Image 2.6 上换了四个人都适用。
-
-**模型：** GPT Image 2.6
-
-```text
-人物：二十岁出头的黑人女生，很短的寸头，戴一对小银耳环，穿米白色风衣。地点：冬夜里游乐园的旋转木马前。一张单独的夜间手持人像照片（画面铺满到四边），拍法是慢门加机顶闪光、拍摄时相机横向甩动，画面要一眼看出这种拍法：背景没有一处是清晰的，整体比人物暗两到三档，地面几乎是黑的；所有的灯（路灯、车灯、摊位和店铺的灯泡）都被拉成横向的长光带，至少有几条横穿整个画面宽度，光带有粗有细、有弯曲，颜色是暖橙、品红和青绿；背景里的路面、人群和建筑只剩下模糊的色块和拖痕，行人被拉成看不出五官的色条，看不出招牌和灯箱的形状，也没有任何文字。人物是画面里唯一清晰的东西：脸和上半身被机顶闪光正面打亮，比背景亮得多，皮肤、发丝、衣服纹理锐利，鼻子下方和下巴下有闪光直打的小块硬阴影；身体朝后的那一侧有一道半透明的拖痕，只是衣服颜色被横向拉出来的一截，宽度不超过身体的一半，没有头部轮廓，也没有五官。人物：在走动中回头看镜头，表情自然，像刚被人叫住，不是摆好的笑；七分身，放在画面中间偏一侧，头顶上方留一点空。胶片：彩色负片，颗粒明显，暗部偏绿，光带高光处有一点光晕。避免：背景清晰、看得清的招牌和文字、品牌标志、脸部模糊、残影里出现第二张脸或第二个头、同一个人出现两个身体、上下或左右分格、多余的手指、磨皮、HDR、插画感。
-```
-
-### [证件照第七张](https://prompix.ai/zh/prompts/fp-seventh-id-photo)
-
-<a href="https://prompix.ai/zh/prompts/fp-seventh-id-photo"><img src="https://api.prompix.ai/media/w480/a7e9e7c84604aeeae617f9787b8d96d79e1a725b78a92e0da62bdada6e93156c.jpg" alt="证件照第七张" width="360"></a>
-
-改开头的人物和底色就能用：一版八张一模一样的证件照，只有第七张没忍住笑了。四个人、四种底色验证过，七张一样、一张破功，一眼就能看懂。
-
-**模型：** GPT Image 2.6
-
-```text
-人物：a Black woman in her early twenties with box braids pulled up into a bun and small gold stud earrings, in a white blouse。背景颜色：red。一张刚从照相馆打印机出来、未经裁切的整张证件照相纸，从正上方垂直俯拍。光面相纸上有八张尺寸相同的小肖像照，分成两排，每排四张；照片之间有细白色裁切线，角落带有细小的裁切标记。其中七张是同一张严肃的证件照：正对镜头，肩膀端正，闭嘴的中性表情，头发整齐地别好，均匀平坦的影棚光，纯色red背景。第七张（第二排从左数第三张）是人物再也忍不住时拍下的一张：双眼紧闭，露齿大笑，头歪向一边，一缕头发散落下来；光线、取景和背景都完全相同。相纸上有柔和的光泽反射，一角略微翘起。避免：任何文字、标志或水印，不同照片中的脸不一致，多于或少于八张照片，拼贴感，数字投影阴影。
 ```
 
 ### [后视镜里的乘客](https://prompix.ai/zh/prompts/fp-taxi-rear-view-passenger)
@@ -609,18 +549,6 @@ Group: a three-generation family of eleven in red sweaters, the grandparents sea
 
 ```text
 城市：哈尔滨。年份：2026。油墨：冰蓝、砖红。取景：松花江边冻住的江面和长长的防洪堤，冰面上凿开一个方形冰窟窿。一张竖版两色孔版印刷（Risograph）城市海报，印在米白色粗面纸上。画面就是参数区写的取景：这是这座城本地人每天看到的一种日常结构，不是这座城最出名的地标，画面里不出现任何著名地标。构图由取景本身的形状决定，配两到三个只属于这里的细节，再加两三个很小的人，在做这里每天都在做的事。画法：整张图由大块平涂色块构成，最多分四层（前景、中景、视觉中心、远景）；细节只画在视觉中心，远景只用一层剪影；不用细密的排线。油墨：只用参数区写的这两种油墨，不用任何别的颜色；两种油墨叠印的地方自然生成第三种颜色；纸的米白就是画面里的高光和天空；不用渐变。印刷质感：两版之间有约 1 毫米的套色错位，平涂色块里有孔版特有的颗粒和轻微不均，暗部用粗网点，边缘略有毛刺。版式：图像是一个直线裁切的长方形，左、右两边留出等宽的纸白边，约为海报宽度的 6%；图像占海报上部约三分之二，下部三分之一是大片留白和文字。文字只有这四项，全部用两种油墨里较深的那一种：城市中文名，大号宋体，横排；城市英文名，小号全大写，字距拉开；一行不超过十个字的中文短句，小号，写一种只有这里才有的声音、气味或时刻，不用"生活""从容""城市"这类泛词，短句末尾不加任何标点；中文名、英文名、短句在图像下方左对齐成一列；年份 2026 单独放在右下角，和短句底边对齐。所有文字逐字准确，全部用简体字。避免：著名地标、明信片机位、细线铜版画、水彩、渐变天空、3D 渲染、贴纸感、卡通人物、招牌和品牌文字、上面四项以外的任何文字、参数区以外的油墨颜色、外框和装饰花边、塞得太满的画面。
-```
-
-### [二〇二七木刻全家福](https://prompix.ai/zh/prompts/fp-new-year-family-woodcut)
-
-<a href="https://prompix.ai/zh/prompts/fp-new-year-family-woodcut"><img src="https://api.prompix.ai/media/w480/a0b8a7010b64949862abfa28026294cffb08745390b006b23365231f2e2f7d5a.jpg" alt="二〇二七木刻全家福" width="360"></a>
-
-套色木刻的新年全家福：三代六口成年人挤在贴春联的木门前，老奶奶抱着小羊玩偶，有人憋笑有人正经。换成你家的人数和年份就是一张年画。
-
-**模型：** GPT Image 2.6
-
-```text
-一幅竖版的套色木刻版画全家福，印在略带纤维的米色宣纸上，像用刻刀在木板上刻出来再拓印的，线条粗、黑白块面分明。一家六口成年人在新年里拍合影，画面里没有儿童：后排站着一对五十岁左右的夫妻，和他们二十八九岁的女儿、女儿的未婚夫，四个人都是成年人的样貌；前排坐着一对七十多岁的老夫妻，满头白发，老奶奶怀里抱着一只白色的小羊玩偶。大家都穿着厚实的冬衣，有人围红围巾。脸部简洁但每个人神态不同，有人憋笑，有人正经。背景是一扇木门，两边贴着红纸春联，红纸上不写字。只用三种颜色：朱红、墨黑和米色，有木纹肌理和轻微套印错位。画面顶部横刻「全家福 二〇二七」。全部文字用简体字，逐字照写，画面上不要其他文字。
 ```
 
 ### [慢杂志冬季封面](https://prompix.ai/zh/prompts/fp-slow-winter-cover)
