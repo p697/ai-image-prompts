@@ -5,9 +5,11 @@
 88 条由 [Prompix](https://prompix.ai/zh) 编写并实测过的 AI 绘画提示词，每条都附上生成的图片。全部以 [CC0](LICENSE) 发布：可以随意复制、修改、
 商用，不需要署名。
 
+[下载双语样本 CSV 或 JSONL](https://prompix.ai/zh/creators/prompix-studio#studio-data)，按模型筛选，对照中英文提示词和成图链接。
+
 更多来自各平台创作者的提示词（都标注了作者和原帖）在 **[prompix.ai](https://prompix.ai/zh)**：
 [AI 绘画提示词](https://prompix.ai/zh/image-prompts) · [AI 视频提示词](https://prompix.ai/zh/video-prompts) · [AI 游戏提示词](https://prompix.ai/zh/game-prompts) ·
-[图片转提示词](https://prompix.ai/zh/image-to-prompt) · [本周热门](https://prompix.ai/zh/trending) · [每日一期](https://prompix.ai/zh/daily)
+[图片转提示词](https://prompix.ai/zh/image-to-prompt) · [视频转提示词](https://prompix.ai/zh/video-to-prompt) · [本周热门](https://prompix.ai/zh/trending) · [每日一期](https://prompix.ai/zh/daily)
 
 热门专题：[圣诞 AI 照片提示词](https://prompix.ai/zh/trends/christmas-ai-photo-prompts) · [80 年代照片提示词](https://prompix.ai/zh/trends/80s-photo-prompts) · [人像照片提示词](https://prompix.ai/zh/uses/portraits) · [Gemini 人像提示词](https://prompix.ai/zh/models/nano-banana/portraits)
 

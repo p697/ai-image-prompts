@@ -5,9 +5,12 @@
 88 AI image prompts written and tested by [Prompix](https://prompix.ai), each shown with its result. They are released under
 [CC0](LICENSE): copy them, change them, use them anywhere, no credit needed.
 
+For a spreadsheet or a script, [download a bilingual sample as CSV or JSONL](https://prompix.ai/creators/prompix-studio#studio-data).
+Filter the CSV by model and compare the English and Chinese prompts beside the result image link.
+
 Thousands more, from creators across the web and credited to each of them, are on **[prompix.ai](https://prompix.ai)**:
 [AI image prompts](https://prompix.ai/image-prompts) · [AI video prompts](https://prompix.ai/video-prompts) · [AI game prompts](https://prompix.ai/game-prompts) ·
-[Image to Prompt](https://prompix.ai/image-to-prompt) · [trending](https://prompix.ai/trending) · [prompt of the day](https://prompix.ai/daily) · [iOS App](https://apps.apple.com/app/id6822283489)
+[Image to Prompt](https://prompix.ai/image-to-prompt) · [Video to Prompt](https://prompix.ai/video-to-prompt) · [trending](https://prompix.ai/trending) · [prompt of the day](https://prompix.ai/daily) · [iOS App](https://apps.apple.com/app/id6822283489)
 
 Popular guides: [Christmas AI photo prompts](https://prompix.ai/trends/christmas-ai-photo-prompts) · [80s photo prompts](https://prompix.ai/trends/80s-photo-prompts) · [AI portrait prompts](https://prompix.ai/uses/portraits) · [Gemini AI photo prompts](https://prompix.ai/models/nano-banana/portraits)
 
